@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Westclips Uploader</title>
+<style>
+  :root { --bg:#fafafa; --fg:#1a1a1a; --muted:#555; --card:#fff; --line:#e3e3e3; --accent:#c4302b; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --fg:#eee; --muted:#aaa; --card:#1e1e1e; --line:#333; } }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin-bottom: 18px; }
+  .yt { display:inline-flex; align-items:center; gap:8px; font-weight:600; }
+  .yt svg { width: 28px; height: 20px; }
+  ol li { margin-bottom: 6px; }
+  footer { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 16px; font-size: .95rem; }
+  footer a { color: var(--accent); margin-right: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Westclips Uploader</h1>
+  <p class="sub">A private desktop tool that publishes short highlight clips to the YouTube channel «Westclips.»</p>
+
+  <div class="card">
+    <div class="yt">
+      <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>
+      Uses YouTube API Services
+    </div>
+    <p>Westclips Uploader runs on the channel owner's own computer. The owner signs in once with Google (OAuth 2.0)
+    and the tool uploads the clips the owner has prepared to the owner's own YouTube channel, using the official
+    YouTube Data API v3 (<code>videos.insert</code>, <code>thumbnails.set</code>, <code>videos.update</code>,
+    <code>channels.list</code>).</p>
+  </div>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li>The owner connects the YouTube channel with the «Connect YouTube» button (Google sign-in and consent screen).</li>
+      <li>The tool prepares a vertical clip (20–60 s), with subtitles and a title the owner can review and edit.</li>
+      <li>The clip is uploaded to the owner's channel as a YouTube Short. Longer edited videos are uploaded only after the owner approves them.</li>
+      <li>The owner can edit the title or delete the upload from the tool at any time.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Who can use it</h2>
+    <p>Only the channel owner. The tool is not offered to the public, has no user accounts, and does not upload to
+    any channel other than the one the owner authorized.</p>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <span>Contact: westclips8@gmail.com</span>
+  </footer>
+</main>
+</body>
+</html>
